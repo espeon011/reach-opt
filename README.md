@@ -2,6 +2,8 @@
 
 『ビジネス課題を解決する技術』5 章の番組選択問題を貪欲法と [RPID](https://crates.io/crates/rpid) で解く. 比較用に, 深さ優先の分枝限定法も入れている.
 
+解説記事 → https://zenn.dev/espeon011/articles/b251dc09d8536c
+
 ## 実行
 
 ```sh
